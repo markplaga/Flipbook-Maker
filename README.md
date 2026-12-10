@@ -36,3 +36,14 @@ Tick **Cut on a Silhouette machine** to keep slips clear of the registration-mar
 Open `index.html` in a browser, or serve the folder with any static host (GitHub Pages, Netlify, etc.).
 
 The Claude-only features (Claude drawing and prompt tailoring) appear only inside Claude; everything else works anywhere.
+## Seen the tour? Suggest a change
+
+This app gets better with ideas from the people who use it.
+
+- **Suggest a change:** tap the button in the app, or [open a suggestion](https://github.com/markplaga/Flipbook-Maker/issues/new?template=suggestion.yml). Approved ideas get built, with your name on them.
+- **Show what you made:** post it in [Show and tell](https://github.com/markplaga/Flipbook-Maker/discussions/categories/show-and-tell), or tag Mark's Workshop on Instagram.
+
+### Ideas from the community
+
+<!-- Add one line per shipped suggestion: - Feature name, suggested by @username (#issue) -->
+_Yours could be first._
