@@ -17,20 +17,22 @@
 //   is fetched on demand and never cached, and version.json is never
 //   intercepted. Non-GET requests are never intercepted.
 // - localStorage / IndexedDB / loaded frames are never touched.
-const RELEASE = '1.0.0-20261126-1';
-const DISPLAY_VERSION = '1.0.0';
+const RELEASE = '1.1.0-20261210-1';
+const DISPLAY_VERSION = '1.1.0';
 const NAMESPACE = 'pwa::markplaga/Flipbook-Maker::';
 const CACHE = NAMESPACE + RELEASE;
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
-  'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'
+  'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
+  'workshop-menu.js'
 ];
 // Shell paths relative to the app base (the worker's scope). The
 // worker lives at the app base, so a request path is the base path
 // plus one of these; at the site root the base path is empty.
 const SHELL_PATHS = new Set([
   '/', '/index.html', '/manifest.webmanifest',
-  '/icons/icon-180.png', '/icons/icon-192.png', '/icons/icon-512.png'
+  '/icons/icon-180.png', '/icons/icon-192.png', '/icons/icon-512.png',
+  '/workshop-menu.js'
 ]);
 
 self.addEventListener('install', e => {
